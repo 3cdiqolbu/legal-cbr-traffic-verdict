@@ -1,0 +1,70 @@
+=== TF-IDF Baseline (EN Stopwords) (K=3) ===
+                   precision    recall  f1-score   support
+
+ Berat (> 18 bln)       0.22      0.18      0.20        11
+Ringan (<= 6 bln)       0.33      0.08      0.12        13
+Sedang (7-18 bln)       0.23      0.50      0.31        10
+
+         accuracy                           0.24        34
+        macro avg       0.26      0.25      0.21        34
+     weighted avg       0.27      0.24      0.20        34
+
+
+=== TF-IDF Refined (ID Legal Stopwords + Pasal) (K=3) ===
+                   precision    recall  f1-score   support
+
+ Berat (> 18 bln)       0.44      0.36      0.40        11
+Ringan (<= 6 bln)       0.20      0.15      0.17        13
+Sedang (7-18 bln)       0.13      0.20      0.16        10
+
+         accuracy                           0.24        34
+        macro avg       0.26      0.24      0.24        34
+     weighted avg       0.26      0.24      0.24        34
+
+
+=== IndoBERT (indobert-base-p1) (K=3) ===
+                   precision    recall  f1-score   support
+
+ Berat (> 18 bln)       0.20      0.36      0.26        11
+Ringan (<= 6 bln)       0.12      0.08      0.10        13
+Sedang (7-18 bln)       0.00      0.00      0.00        10
+
+         accuracy                           0.15        34
+        macro avg       0.11      0.15      0.12        34
+     weighted avg       0.11      0.15      0.12        34
+
+
+=== TF-IDF Baseline (EN Stopwords) (K=5) ===
+                   precision    recall  f1-score   support
+
+ Berat (> 18 bln)       0.00      0.00      0.00        11
+Ringan (<= 6 bln)       0.17      0.08      0.11        13
+Sedang (7-18 bln)       0.17      0.40      0.24        10
+
+         accuracy                           0.15        34
+        macro avg       0.11      0.16      0.12        34
+     weighted avg       0.11      0.15      0.11        34
+
+
+=== TF-IDF Refined (ID Legal Stopwords + Pasal) (K=5) ===
+                   precision    recall  f1-score   support
+
+ Berat (> 18 bln)       0.33      0.36      0.35        11
+Ringan (<= 6 bln)       0.12      0.08      0.10        13
+Sedang (7-18 bln)       0.14      0.20      0.17        10
+
+         accuracy                           0.21        34
+        macro avg       0.20      0.21      0.20        34
+     weighted avg       0.20      0.21      0.20        34
+
+
+=== IndoBERT (indobert-base-p1) (K=5) ===
+                   precision    recall  f1-score   support
+
+ Berat (> 18 bln)       0.24      0.45      0.31        11
+Ringan (<= 6 bln)       0.20      0.15      0.17        13
+Sedang (7-18 bln)       0.00      0.00      0.00        10
+
+         accuracy                           0.21        34
+        macro avg       0.15      0.20      0.16        34
+     weighted avg       0.15      0.21      0.17        34

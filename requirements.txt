@@ -1,0 +1,12 @@
+pdfplumber
+pandas
+numpy
+scikit-learn
+beautifulsoup4
+requests
+transformers
+torch
+tqdm
+openpyxl
+joblib
+streamlit

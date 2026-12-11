@@ -1,0 +1,7 @@
+Model,K,Accuracy (%),Precision W (%),Recall W (%),F1 Weighted (%),F1 Macro (%),MAE (Bulan),Avg Top-K Sim
+TF-IDF Baseline (EN Stopwords),3,23.53,26.62,23.53,20.44,21.25,12.12,0.4339
+TF-IDF Refined (ID Legal Stopwords + Pasal),3,23.53,25.95,23.53,24.3,24.46,11.21,0.2445
+IndoBERT (indobert-base-p1),3,14.71,11.25,14.71,11.99,11.78,14.11,0.8997
+TF-IDF Baseline (EN Stopwords),5,14.71,11.49,14.71,11.15,11.59,12.16,0.4145
+TF-IDF Refined (ID Legal Stopwords + Pasal),5,20.59,19.77,20.59,19.8,20.32,12.0,0.2225
+IndoBERT (indobert-base-p1),5,20.59,15.35,20.59,16.76,16.21,12.79,0.893
